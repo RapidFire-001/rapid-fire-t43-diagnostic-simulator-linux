@@ -5,6 +5,8 @@ Review a shift, record a drive and compare runs on a 64-bit Intel or AMD compute
 
 [**Download Linux Desktop 1.0.0 (ZIP)**](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator-linux/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-Linux-Desktop-amd64.zip) · [Illustrated owner guide](Owner-Guide.pdf) · [Checksums](SHA256SUMS.txt) · [Release notes](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator-linux/releases/tag/v1.0.0) · [Contact Rapid Fire](mailto:support@rapidfiresoftware.net)
 
+[Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
+
 ![Example replay with the six Transmission charts and a saved marker](dashboard.png)
 
 ## Choose the installer
