@@ -1,2 +1,2 @@
-1bb03fc5c74496920f01df17f03a612bb860c93125b82b0d0eb38647be8dcf2d  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-Linux-Desktop-amd64.zip
+c5a08b917d8592c0a551ce7a1cd44ad39c053e39ec1a1e5ba1399afd40fa25da  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-Linux-Desktop-amd64.zip
 ff984b3eb32b0e353adafabf9a5664d4e1fc9ccd8180317b15a438be0743cffa  Rapid-Fire-T43-Linux-Desktop-Owner-Guide.pdf
